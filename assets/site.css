@@ -1,0 +1,19 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/space-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/space-grotesk-latin-700-normal.woff2) format('woff2')}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;color:#0D1B2A;background:#F4F7F9}
+a{color:#0A5E8A}a:hover{color:#06405F}
+h1,h2,h3{font-family:'Space Grotesk','Inter',sans-serif}
+section{scroll-margin-top:80px}
+summary{cursor:pointer}
+input,select,textarea,button{font-family:inherit}
+.btn{display:inline-block;background:#C2410C;color:#FFFFFF;font-weight:700;text-decoration:none;border-radius:12px}
+.btn:hover{background:#9A3412;color:#FFFFFF}
+.dg-steps{display:none}
+@media (max-width:720px){.dg-steps{display:flex}}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:720px){#app header{position:static!important}}

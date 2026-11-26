@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capacityon.com/sitemap.xml
