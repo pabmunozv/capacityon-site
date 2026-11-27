@@ -1,3 +1,7 @@
+# v12.1 (27-nov-2026): pilot price not published
+
+Owner decision 27-nov-2026: the pilot card no longer shows a number. It reads "Quoted after a free review" (FR/ES equivalents); the pilot is priced after a free 30-minute review of the fleet's assets and data. Internal floor: $1,490, adjusted to the asset mix (not published). Module prices, device table and calculator stay public. Applied with `src/patch_v12b.py`.
+
 # v12 (27-nov-2026): approved value messaging
 
 Approved by the owner on 27-nov-2026 (doc "CapacityOn — Casos de uso y propuesta de valor (consolidado)"). Applied with `src/patch_v12.py`; edit `src/Main.dc.html` directly from now on.
