@@ -16,4 +16,4 @@ input,select,textarea,button{font-family:inherit}
 .dg-steps{display:none}
 @media (max-width:720px){.dg-steps{display:flex}}
 html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:720px){#app header{position:static!important}}
+@media (max-width:720px){#app header{position:static!important}#app header nav{display:none!important}}

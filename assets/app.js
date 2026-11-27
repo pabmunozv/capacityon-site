@@ -121,9 +121,9 @@ bill: "M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3"
 var COL = ["#B42318", "#0A7A5A", "#C2410C"];
 var T = {
  "en": {
-  "cta": "Join the 90-day pilot",
-  "ctaShort": "Join the pilot",
-  "cta2": "See the use cases",
+  "cta": "Book a 30-min fleet review",
+  "ctaShort": "Book a review",
+  "cta2": "See pricing",
   "tagline": "Fleet data, turned into done work.",
   "eyebrow": "Automated back office for fleets · Ontario",
   "h1": "Save money. Stay compliant. Bill every charge.",
@@ -133,7 +133,7 @@ var T = {
    "You approve anything that bills",
    "No 3-year contract"
   ],
-  "phAlt": "Example phone feed with three alerts. Protect: trailer 53-112 door opened at 2:14 AM in a Mississauga yard with no load scheduled; owner called. Comply: reefer T-08 at 7.4 °C, set 2 to 4 °C, for 18 minutes; driver and dispatch alerted; excursion logged. Bill: unit 214 at Brampton DC past free time; broker notified; detention 2 h 15 min = $168.75 waiting for approval.",
+  "phAlt": "Example phone feed with three alerts. Protect: trailer 53-112 door opened at 2:14 AM in a Mississauga yard with no load scheduled; owner alerted. Comply: reefer T-08 at 7.4 °C, set 2 to 4 °C, for 18 minutes; driver and dispatch alerted; excursion logged. Bill: unit 214 at Brampton DC past free time; broker notified; detention 2 h 15 min = $168.75 waiting for approval.",
   "phCap": "Example · simulated data",
   "pbT": "Your trucks already produce the data. Most of it never turns into action.",
   "pbSub": "Alerts come too late, temperature records are missing when an audit or claim arrives, and extra charges go unbilled. Each one costs money.",
@@ -166,7 +166,7 @@ var T = {
    },
    {
     "t": "We watch and act",
-    "d": "Rules and AI agents watch every event 24/7 and send the alerts, notices and follow-ups you choose."
+    "d": "Rules check every event as it arrives and send the alerts, notices and follow-ups you choose. Our team sets and tunes them with you."
    },
    {
     "t": "You approve",
@@ -208,7 +208,7 @@ var T = {
    },
    {
     "q": "Do I need new hardware?",
-    "a": "Not always. If your GPS or ELD data can be shared, we start with it. If not, we install certified devices: one install fee (from $59) and a monthly rent from $10 on a 12-month term."
+    "a": "Not always. If your GPS or ELD data can be shared, we start with it. If not, we install devices certified for use in Canada (ISED): one install fee (from $59) and a monthly rent from $10 on a 12-month term."
    },
    {
     "q": "How long is the contract?",
@@ -219,8 +219,8 @@ var T = {
     "a": "You decide. If you continue, there is no setup fee: the pilot already covers it. If not, we pick up the devices."
    },
    {
-    "q": "I already use Samsara, Geotab or Motive.",
-    "a": "Keep it. Where your provider allows data sharing, CapacityOn works from that data and adds the follow-up, the records and the billing lines."
+    "q": "I already use Samsara, Geotab or another provider.",
+    "a": "Keep it. Where your provider and its terms allow data sharing, CapacityOn works from that data and adds the follow-up, the records and the charge lines. We confirm this for your provider on the scoping call."
    },
    {
     "q": "What does it do on its own?",
@@ -238,10 +238,13 @@ var T = {
     "q": "Who owns the data?",
     "a": "You do. You can export your records anytime. It is used only to run your service and is never sold. We track trucks, trailers and loads, not people."
    },
-   {"q": "Who is CapacityOn for?", "a": "Ontario carriers, reefer fleets, couriers and trailer or equipment owners who want their data to save money, keep them compliant and get charges paid. We are now taking on our founding fleets, and every pilot is run directly by our team."}
+   {
+    "q": "Who is CapacityOn for?",
+    "a": "Ontario carriers, reefer fleets, couriers and trailer or equipment owners who want their data to save money, keep them compliant and get charges paid. We are now taking on our founding fleets, and every pilot is run directly by our team."
+   }
   ],
   "cTitle": "Be one of our first Ontario fleets",
-  "cSub": "Tell us what you want to solve first. We reply within two business days with a pilot proposal.",
+  "cSub": "Tell us what you want to solve first. We reply within two business days to set up a 30-minute review of your fleet.",
   "fName": "Name",
   "fCompany": "Company",
   "fContact": "Email or phone (WhatsApp)",
@@ -253,12 +256,12 @@ var T = {
    "More than 50"
   ],
   "fMore": "Anything else? (optional)",
-  "sendL": "Join the 90-day pilot",
+  "sendL": "Book my fleet review",
   "err": "Please fill in your name, company and an email or phone.",
   "alerts": [
    {
     "tag": "Protect",
-    "m": "Trailer 53-112: door opened 2:14 AM, Mississauga yard. No load scheduled. Owner called, location shared. Reply 1 = expected, 2 = escalate.",
+    "m": "Trailer 53-112: door opened 2:14 AM, Mississauga yard. No load scheduled. Owner alerted, location shared. Reply 1 = expected, 2 = escalate.",
     "time": "2:15 AM"
    },
    {
@@ -284,7 +287,7 @@ var T = {
     "tag": "Protect & act",
     "t": "Know when assets move",
     "when": "A door opens or a trailer moves outside approved hours.",
-    "act": "Alert the owner by WhatsApp, call if there is no answer, and share the live location.",
+    "act": "Alert the owner by WhatsApp, escalate by your rules if there is no answer, and share the live location.",
     "get": "Minutes to react, not the next morning.",
     "proof": "a time-stamped event log for police and your insurer."
    },
@@ -333,7 +336,7 @@ var T = {
     "note": "Same price with your ELD or GPS data or with our devices.",
     "bul": [
      "Theft, door and movement alerts",
-     "Every alert followed up until someone answers",
+     "Escalation by your rules if no one answers",
      "Time-stamped event log for police and insurers"
     ]
    },
@@ -390,14 +393,12 @@ var T = {
   "esSw": "Software",
   "esHw": "Hardware rental",
   "esSetup": "One-time setup",
-  "esMin": "Minimum of $500/month applied.",
-  "esFee": "Bill performance fee on extra charges you get paid: quoted.",
   "esBuy": "Prefer to buy devices? Cost +15%, quoted.",
   "esTax": "CAD, plus tax. Reefers include Protect + Comply. Setup quoted for your fleet.",
   "esCta": "Send me this quote",
   "plT": "90-day pilot",
   "plPrice": "$1,490 + tax",
-  "plD": "Up to 5 assets (max. 2 reefer connectors) for 90 days. Setup, devices, installs and all modules included. Continue and there is no setup fee: the pilot already covers it. No obligation after the pilot.",
+  "plD": "Up to 5 assets (max. 2 reefer connectors) for 90 days. Setup, devices, installs and all modules included. Continue and there is no setup fee: the pilot already covers it. No obligation after the pilot. The pilot report is yours either way.",
   "foT": "Founding Fleet Program",
   "foD": "10 Ontario fleets: 15% off for 12 months, priority on custom rules and a direct line to our team.",
   "foGive": "In return: a case study with your results (named or anonymous) and two reference calls a year.",
@@ -411,11 +412,11 @@ var T = {
    "None"
   ],
   "tm": "WhatsApp is a trademark of its owner.",
-  "dgAlt": "How CapacityOn works: 1 install GPS, door and temperature sensors or use your ELD; 2 track live data; 3 see maps, charts and records; 4 act: an AI agent calls the driver, dispatch gets an alert, the BOL, POD and other documents are saved and available in the app, and the invoice is sent with proof; 5 value: react to theft in minutes, records ready for any audit, charges billed with proof, secure document download 24/7.",
+  "dgAlt": "How CapacityOn works: 1 install GPS, door and temperature sensors or use your ELD; 2 track live data; 3 see maps, charts and records; 4 act: the driver and dispatch get alerts, the BOL, POD and other documents are saved and available in the app, and charge lines are prepared with proof for your invoice; 5 value: react to theft in minutes, records ready for audits, charges billed with proof, secure document download anytime.",
   "dg1": "INSTALL",
   "dg1s": "GPS · door · temp, or your ELD",
   "dg2": "TRACK",
-  "dg2s": "Live data, 24/7",
+  "dg2s": "Live data",
   "dg3": "SEE",
   "dg3s": "Map, charts, records",
   "dg4": "ACT",
@@ -424,10 +425,10 @@ var T = {
   "dgDoor": "DOOR",
   "dgCloud": "CLOUD",
   "dgActs": [
-   "AI agent calls the driver",
+   "Alert to the driver",
    "Alert to dispatch",
    "BOL, POD + docs in the app",
-   "Invoice + proof sent"
+   "Charge + proof, to invoice"
   ],
   "dgVals": [
    {
@@ -436,7 +437,7 @@ var T = {
    },
    {
     "tag": "COMPLY",
-    "t": "Records ready for any audit"
+    "t": "Records ready for audits"
    },
    {
     "tag": "GET PAID",
@@ -444,7 +445,7 @@ var T = {
    },
    {
     "tag": "DOCUMENTS",
-    "t": "Secure download, 24/7"
+    "t": "Secure download, anytime"
    }
   ],
   "dvT": "Devices, only if you need them",
@@ -467,7 +468,7 @@ var T = {
    },
    {
     "n": "Reefer connector",
-    "u": "Reads the reefer unit (Carrier, Thermo King)",
+    "u": "Reads Carrier units; Thermo King via thermograph",
     "i": "$249",
     "r": "$45"
    },
@@ -500,21 +501,29 @@ var T = {
    }
   ],
   "fdSign": "The CapacityOn team",
-  "micro": "Sending opens your email app with the details filled in.",
+  "micro": "Your request goes straight to our team.",
   "privacy": "We use your details only to answer this request and never sell them.",
-  "sentT": "Almost done",
-  "sentD": "Your email app should have opened with your request. Press send there. If it didn't open, write to",
+  "sentT": "Request received",
+  "sentD": "Thank you. We reply within two business days. Need us sooner? Write to",
   "mailSubj": "CapacityOn pilot request",
   "req": "Required.",
   "pick": "Select…",
   "foot": "CapacityOn · Toronto, Ontario",
   "cold": "We also source cooler trailers and reefer vans in the Greater Toronto Area.",
-  "srcT": "References:"
+  "srcT": "References:",
+  "ctaMicro": "30 minutes on your fleet. No cost, no obligation.",
+  "privLink": "Privacy policy",
+  "sending": "Sending…",
+  "mailT": "Almost done",
+  "mailD": "Your email app should have opened with your request. Press send there. If it didn't open, write to",
+  "navUc": "Use cases",
+  "navPl": "Pilot",
+  "navFaq": "FAQ"
  },
  "fr": {
-  "cta": "Rejoindre le projet pilote",
-  "ctaShort": "Projet pilote",
-  "cta2": "Voir les cas d'usage",
+  "cta": "Réserver une revue de flotte (30 min)",
+  "ctaShort": "Réserver une revue",
+  "cta2": "Voir les prix",
   "tagline": "Les données de votre flotte, transformées en travail fait.",
   "eyebrow": "Gestion administrative automatisée pour flottes · Ontario",
   "h1": "Économisez. Restez conforme. Facturez tout.",
@@ -524,7 +533,7 @@ var T = {
    "Vous approuvez tout ce qui est facturé",
    "Pas de contrat de 3 ans"
   ],
-  "phAlt": "Exemple de fil d'alertes sur téléphone. Protéger : porte de la remorque 53-112 ouverte à 2 h 14 dans une cour de Mississauga sans chargement prévu; propriétaire appelé. Conformité : groupe frigorifique T-08 à 7,4 °C, consigne 2 à 4 °C, pendant 18 minutes; écart consigné. Facturer : unité 214 au CD de Brampton au-delà du temps libre; courtier avisé; 2 h 15 d'attente, 168,75 $, en attente d'approbation.",
+  "phAlt": "Exemple de fil d'alertes sur téléphone. Protéger : porte de la remorque 53-112 ouverte à 2 h 14 dans une cour de Mississauga sans chargement prévu; propriétaire alerté. Conformité : groupe frigorifique T-08 à 7,4 °C, consigne 2 à 4 °C, pendant 18 minutes; écart consigné. Facturer : unité 214 au CD de Brampton au-delà du temps libre; courtier avisé; 2 h 15 d'attente, 168,75 $, en attente d'approbation.",
   "phCap": "Exemple · données simulées",
   "pbT": "Vos camions produisent déjà les données. La plupart ne mènent à aucune action.",
   "pbSub": "Les alertes arrivent trop tard, les registres de température manquent lors d'un audit ou d'une réclamation, et les frais accessoires ne sont pas facturés. Chaque cas coûte de l'argent.",
@@ -557,7 +566,7 @@ var T = {
    },
    {
     "t": "Nous surveillons et agissons",
-    "d": "Des règles et des agents d'IA suivent chaque événement 24 h/24 et envoient les alertes, avis et relances que vous choisissez."
+    "d": "Des règles vérifient chaque événement dès qu'il arrive et envoient les alertes, avis et relances que vous choisissez. Notre équipe les configure et les ajuste avec vous."
    },
    {
     "t": "Vous approuvez",
@@ -599,7 +608,7 @@ var T = {
    },
    {
     "q": "Ai-je besoin de nouveau matériel?",
-    "a": "Pas toujours. Si les données de votre GPS ou DCE peuvent être partagées, nous commençons avec elles. Sinon, nous installons des appareils certifiés : des frais d'installation (dès 59 $) et une location mensuelle dès 10 $, sur 12 mois."
+    "a": "Pas toujours. Si les données de votre GPS ou DCE peuvent être partagées, nous commençons avec elles. Sinon, nous installons des appareils homologués au Canada (ISDE) : des frais d'installation (dès 59 $) et une location mensuelle dès 10 $, sur 12 mois."
    },
    {
     "q": "Quelle est la durée du contrat?",
@@ -610,8 +619,8 @@ var T = {
     "a": "Vous décidez. Si vous continuez, aucuns frais de mise en place : le projet pilote les couvre déjà. Sinon, nous récupérons les appareils."
    },
    {
-    "q": "J'utilise déjà Samsara, Geotab ou Motive.",
-    "a": "Gardez-le. Si votre fournisseur permet le partage de données, CapacityOn travaille à partir de ces données et ajoute le suivi, les registres et les lignes de facture."
+    "q": "J'utilise déjà Samsara, Geotab ou un autre fournisseur.",
+    "a": "Gardez-le. Si votre fournisseur et ses conditions permettent le partage de données, CapacityOn travaille à partir de ces données et ajoute le suivi, les registres et les lignes de frais. Nous le confirmons pour votre fournisseur lors de l'appel de cadrage."
    },
    {
     "q": "Que fait-il tout seul?",
@@ -629,10 +638,13 @@ var T = {
     "q": "À qui appartiennent les données?",
     "a": "À vous. Vous pouvez exporter vos registres en tout temps. Elles servent uniquement à faire fonctionner votre service et ne sont jamais vendues. Nous suivons les camions, les remorques et les chargements, pas les personnes."
    },
-   {"q": "À qui s'adresse CapacityOn?", "a": "Aux transporteurs, flottes réfrigérées, messageries et propriétaires de remorques ou d'équipement de l'Ontario qui veulent que leurs données leur fassent économiser, les gardent conformes et fassent payer leurs frais. Nous accueillons maintenant nos flottes fondatrices, et chaque projet pilote est mené directement par notre équipe."}
+   {
+    "q": "À qui s'adresse CapacityOn?",
+    "a": "Aux transporteurs, flottes réfrigérées, messageries et propriétaires de remorques ou d'équipement de l'Ontario qui veulent que leurs données leur fassent économiser, les gardent conformes et fassent payer leurs frais. Nous accueillons maintenant nos flottes fondatrices, et chaque projet pilote est mené directement par notre équipe."
+   }
   ],
   "cTitle": "Devenez l'une de nos premières flottes en Ontario",
-  "cSub": "Dites-nous ce que vous voulez régler en premier. Nous répondons en deux jours ouvrables avec une proposition de projet pilote.",
+  "cSub": "Dites-nous ce que vous voulez régler en premier. Nous répondons en deux jours ouvrables pour fixer une revue de 30 minutes de votre flotte.",
   "fName": "Nom",
   "fCompany": "Entreprise",
   "fContact": "Courriel ou téléphone (WhatsApp)",
@@ -644,12 +656,12 @@ var T = {
    "Plus de 50"
   ],
   "fMore": "Autre chose? (facultatif)",
-  "sendL": "Rejoindre le projet pilote",
+  "sendL": "Réserver ma revue de flotte",
   "err": "Indiquez votre nom, votre entreprise et un courriel ou un téléphone.",
   "alerts": [
    {
     "tag": "Protéger",
-    "m": "Remorque 53-112 : porte ouverte à 2 h 14, cour de Mississauga. Aucun chargement prévu. Propriétaire appelé, position partagée. Répondez 1 = prévu, 2 = escalader.",
+    "m": "Remorque 53-112 : porte ouverte à 2 h 14, cour de Mississauga. Aucun chargement prévu. Propriétaire alerté, position partagée. Répondez 1 = prévu, 2 = escalader.",
     "time": "2 h 15"
    },
    {
@@ -675,7 +687,7 @@ var T = {
     "tag": "Protéger et agir",
     "t": "Sachez quand vos actifs bougent",
     "when": "Une porte s'ouvre ou une remorque bouge hors des heures prévues.",
-    "act": "Alerte WhatsApp au propriétaire, appel s'il ne répond pas, position en direct partagée.",
+    "act": "Alerte WhatsApp au propriétaire, escalade selon vos règles s'il ne répond pas, position en direct partagée.",
     "get": "Quelques minutes pour réagir, pas le lendemain matin.",
     "proof": "journal horodaté des événements pour la police et votre assureur."
    },
@@ -724,7 +736,7 @@ var T = {
     "note": "Même prix avec les données de votre DCE ou GPS, ou avec nos appareils.",
     "bul": [
      "Alertes de vol, de porte et de mouvement",
-     "Chaque alerte suivie jusqu'à une réponse",
+     "Escalade selon vos règles si personne ne répond",
      "Journal horodaté pour la police et l'assureur"
     ]
    },
@@ -781,14 +793,12 @@ var T = {
   "esSw": "Logiciel",
   "esHw": "Location d'équipement",
   "esSetup": "Mise en place unique",
-  "esMin": "Minimum de 500 $/mois appliqué.",
-  "esFee": "Frais de rendement de Facturer : sur devis.",
   "esBuy": "Vous préférez acheter les appareils? Coût +15 %, sur devis.",
   "esTax": "$ CA, taxes en sus. Les remorques frigo incluent Protéger + Conformité. Mise en place sur devis.",
   "esCta": "M'envoyer cette estimation",
   "plT": "Projet pilote de 90 jours",
   "plPrice": "1 490 $ + taxes",
-  "plD": "Jusqu'à 5 actifs (max. 2 connecteurs frigo) pendant 90 jours. Mise en place, appareils, installation et tous les modules inclus. Si vous continuez, aucuns frais de mise en place : le projet pilote les couvre déjà. Aucune obligation après le projet pilote.",
+  "plD": "Jusqu'à 5 actifs (max. 2 connecteurs frigo) pendant 90 jours. Mise en place, appareils, installation et tous les modules inclus. Si vous continuez, aucuns frais de mise en place : le projet pilote les couvre déjà. Aucune obligation après le projet pilote. Le rapport du projet pilote vous appartient dans tous les cas.",
   "foT": "Programme flottes fondatrices",
   "foD": "10 flottes de l'Ontario : 15 % de rabais pendant 12 mois, priorité sur les règles sur mesure et ligne directe avec notre équipe.",
   "foGive": "En échange : une étude de cas avec vos résultats (nommée ou anonyme) et deux appels de référence par année.",
@@ -802,11 +812,11 @@ var T = {
    "Aucun"
   ],
   "tm": "WhatsApp est une marque de commerce de son propriétaire.",
-  "dgAlt": "Fonctionnement de CapacityOn : 1 installer des capteurs GPS, de porte et de température ou utiliser votre DCE; 2 suivre les données en direct; 3 voir cartes, graphiques et registres; 4 agir : un agent IA appelle le chauffeur, la répartition reçoit une alerte, le BOL, la POD et les autres documents sont archivés et disponibles dans l'app, et la facture part avec les preuves; 5 valeur : réagir au vol en minutes, registres prêts pour l'audit, frais facturés avec preuves, téléchargement sécurisé 24/7.",
+  "dgAlt": "Fonctionnement de CapacityOn : 1 installer des capteurs GPS, de porte et de température ou utiliser votre DCE; 2 suivre les données en direct; 3 voir cartes, graphiques et registres; 4 agir : le chauffeur et la répartition reçoivent des alertes, le BOL, le POD et les autres documents sont enregistrés et disponibles dans l'app, et les lignes de frais sont préparées avec preuves pour votre facture; 5 valeur : réagir au vol en quelques minutes, registres prêts pour les audits, frais facturés avec preuves, téléchargement sécurisé en tout temps.",
   "dg1": "INSTALLER",
   "dg1s": "GPS · porte · temp., ou votre DCE",
   "dg2": "SUIVRE",
-  "dg2s": "Données en direct, 24/7",
+  "dg2s": "Données en direct",
   "dg3": "VOIR",
   "dg3s": "Carte, graphiques, registres",
   "dg4": "AGIR",
@@ -815,10 +825,10 @@ var T = {
   "dgDoor": "PORTE",
   "dgCloud": "NUAGE",
   "dgActs": [
-   "L'IA appelle le chauffeur",
+   "Alerte au chauffeur",
    "Alerte à la répartition",
    "BOL, POD + docs dans l'app",
-   "Facture + preuves envoyées"
+   "Frais + preuves à facturer"
   ],
   "dgVals": [
    {
@@ -835,7 +845,7 @@ var T = {
    },
    {
     "tag": "DOCUMENTS",
-    "t": "Téléchargement sécurisé 24/7"
+    "t": "Téléchargement sécurisé, en tout temps"
    }
   ],
   "dvT": "Appareils, seulement si nécessaire",
@@ -858,7 +868,7 @@ var T = {
    },
    {
     "n": "Connecteur de groupe frigorifique",
-    "u": "Lit le groupe (Carrier, Thermo King)",
+    "u": "Lit les groupes Carrier; Thermo King via thermographe",
     "i": "249 $",
     "r": "45 $"
    },
@@ -891,21 +901,29 @@ var T = {
    }
   ],
   "fdSign": "L'équipe CapacityOn",
-  "micro": "L'envoi ouvre votre application de courriel avec les détails remplis.",
+  "micro": "Votre demande est transmise directement à notre équipe.",
   "privacy": "Vos coordonnées servent uniquement à répondre à cette demande et ne sont jamais vendues.",
-  "sentT": "Presque terminé",
-  "sentD": "Votre application de courriel devrait s'être ouverte avec votre demande. Appuyez sur Envoyer. Sinon, écrivez à",
+  "sentT": "Demande reçue",
+  "sentD": "Merci. Nous répondons en deux jours ouvrables. Besoin d'une réponse plus rapide? Écrivez à",
   "mailSubj": "Demande de projet pilote CapacityOn",
   "req": "Obligatoire.",
   "pick": "Choisir…",
   "foot": "CapacityOn · Toronto (Ontario)",
   "cold": "Nous trouvons aussi des remorques et des fourgons réfrigérés dans la région du Grand Toronto.",
-  "srcT": "Références :"
+  "srcT": "Références :",
+  "ctaMicro": "30 minutes sur votre flotte. Sans frais ni engagement.",
+  "privLink": "Politique de confidentialité",
+  "sending": "Envoi…",
+  "mailT": "Presque terminé",
+  "mailD": "Votre application de courriel devrait s'être ouverte avec votre demande. Appuyez sur Envoyer. Sinon, écrivez à",
+  "navUc": "Cas d'usage",
+  "navPl": "Projet pilote",
+  "navFaq": "FAQ"
  },
  "es": {
-  "cta": "Únase al piloto de 90 días",
-  "ctaShort": "Unirme al piloto",
-  "cta2": "Ver casos de uso",
+  "cta": "Agende una revisión de flota de 30 min",
+  "ctaShort": "Agendar revisión",
+  "cta2": "Ver precios",
   "tagline": "Los datos de su flota, convertidos en trabajo hecho.",
   "eyebrow": "Back office automatizado para flotas · Ontario",
   "h1": "Ahorre. Cumpla. Cobre cada cargo.",
@@ -915,7 +933,7 @@ var T = {
    "Usted aprueba todo lo que se cobra",
    "Sin contrato de 3 años"
   ],
-  "phAlt": "Ejemplo de alertas en el teléfono. Proteger: puerta del remolque 53-112 abierta a las 02:14 en un patio de Mississauga sin carga programada; se llamó al dueño. Cumplir: reefer T-08 a 7,4 °C, rango 2 a 4 °C, por 18 minutos; desvío registrado. Cobrar: unidad 214 en el CD de Brampton pasado el tiempo libre; bróker avisado; espera de 2 h 15 min, 168,75 dólares, esperando aprobación.",
+  "phAlt": "Ejemplo de alertas en el teléfono. Proteger: puerta del remolque 53-112 abierta a las 02:14 en un patio de Mississauga sin carga programada; se alertó al dueño. Cumplir: reefer T-08 a 7,4 °C, rango 2 a 4 °C, por 18 minutos; desvío registrado. Cobrar: unidad 214 en el CD de Brampton pasado el tiempo libre; bróker avisado; espera de 2 h 15 min, 168,75 dólares, esperando aprobación.",
   "phCap": "Ejemplo · datos simulados",
   "pbT": "Sus camiones ya generan los datos. La mayoría nunca se convierte en acción.",
   "pbSub": "Las alertas llegan tarde, faltan registros de temperatura cuando llega una auditoría o un reclamo, y los cargos extra no se cobran. Cada caso cuesta dinero.",
@@ -948,7 +966,7 @@ var T = {
    },
    {
     "t": "Vigilamos y actuamos",
-    "d": "Reglas y agentes de IA siguen cada evento 24/7 y envían las alertas, avisos y seguimientos que usted elija."
+    "d": "Las reglas revisan cada evento en cuanto llega y envían las alertas, avisos y seguimientos que usted elija. Nuestro equipo las configura y ajusta con usted."
    },
    {
     "t": "Usted aprueba",
@@ -990,7 +1008,7 @@ var T = {
    },
    {
     "q": "¿Necesito hardware nuevo?",
-    "a": "No siempre. Si los datos de su GPS o ELD se pueden compartir, partimos con ellos. Si no, instalamos equipos certificados: una instalación (desde $59) y un arriendo mensual desde $10, por 12 meses."
+    "a": "No siempre. Si los datos de su GPS o ELD se pueden compartir, partimos con ellos. Si no, instalamos equipos certificados para Canadá (ISED): una instalación (desde $59) y un arriendo mensual desde $10, por 12 meses."
    },
    {
     "q": "¿Cuánto dura el contrato?",
@@ -1001,8 +1019,8 @@ var T = {
     "a": "Usted decide. Si continúa, no paga puesta en marcha: el piloto ya la cubre. Si no, retiramos los equipos."
    },
    {
-    "q": "Ya uso Samsara, Geotab o Motive.",
-    "a": "Consérvelo. Si su proveedor permite compartir datos, CapacityOn trabaja con esos datos y agrega el seguimiento, los registros y las líneas de factura."
+    "q": "Ya uso Samsara, Geotab u otro proveedor.",
+    "a": "Consérvelo. Si su proveedor y sus términos permiten compartir datos, CapacityOn trabaja con esos datos y agrega el seguimiento, los registros y las líneas de cargo. Lo confirmamos para su proveedor en la llamada de alcance."
    },
    {
     "q": "¿Qué hace por su cuenta?",
@@ -1020,10 +1038,13 @@ var T = {
     "q": "¿De quién son los datos?",
     "a": "Suyos. Puede exportar sus registros cuando quiera. Se usan solo para operar su servicio y nunca se venden. Seguimos camiones, remolques y cargas, no personas."
    },
-   {"q": "¿Para quién es CapacityOn?", "a": "Para transportistas, flotas refrigeradas, mensajería y dueños de remolques o equipos en Ontario que quieren que sus datos les ahorren dinero, los mantengan en cumplimiento y les ayuden a cobrar sus cargos. Estamos incorporando a nuestras flotas fundadoras, y cada piloto lo lleva directamente nuestro equipo."}
+   {
+    "q": "¿Para quién es CapacityOn?",
+    "a": "Para transportistas, flotas refrigeradas, mensajería y dueños de remolques o equipos en Ontario que quieren que sus datos les ahorren dinero, los mantengan en cumplimiento y les ayuden a cobrar sus cargos. Estamos incorporando a nuestras flotas fundadoras, y cada piloto lo lleva directamente nuestro equipo."
+   }
   ],
   "cTitle": "Sea una de nuestras primeras flotas en Ontario",
-  "cSub": "Cuéntenos qué quiere resolver primero. Respondemos en dos días hábiles con una propuesta de piloto.",
+  "cSub": "Cuéntenos qué quiere resolver primero. Respondemos en dos días hábiles para agendar una revisión de 30 minutos de su flota.",
   "fName": "Nombre",
   "fCompany": "Empresa",
   "fContact": "Correo o teléfono (WhatsApp)",
@@ -1035,12 +1056,12 @@ var T = {
    "Más de 50"
   ],
   "fMore": "¿Algo más? (opcional)",
-  "sendL": "Unirme al piloto de 90 días",
+  "sendL": "Agendar mi revisión de flota",
   "err": "Complete su nombre, empresa y un correo o teléfono.",
   "alerts": [
    {
     "tag": "Proteger",
-    "m": "Remolque 53-112: puerta abierta 02:14, patio de Mississauga. Sin carga programada. Dueño llamado, ubicación compartida. Responda 1 = previsto, 2 = escalar.",
+    "m": "Remolque 53-112: puerta abierta 02:14, patio de Mississauga. Sin carga programada. Dueño alertado, ubicación compartida. Responda 1 = previsto, 2 = escalar.",
     "time": "02:15"
    },
    {
@@ -1066,7 +1087,7 @@ var T = {
     "tag": "Proteger y actuar",
     "t": "Sepa cuándo se mueven sus activos",
     "when": "Se abre una puerta o un remolque se mueve fuera del horario aprobado.",
-    "act": "Avisamos al dueño por WhatsApp, llamamos si no responde y compartimos la ubicación en vivo.",
+    "act": "Avisamos al dueño por WhatsApp, escalamos según sus reglas si no responde y compartimos la ubicación en vivo.",
     "get": "Minutos para reaccionar, no a la mañana siguiente.",
     "proof": "registro de eventos con hora para la policía y su aseguradora."
    },
@@ -1115,7 +1136,7 @@ var T = {
     "note": "Mismo precio con los datos de su ELD o GPS, o con nuestros equipos.",
     "bul": [
      "Alertas de robo, puerta y movimiento",
-     "Cada alerta con seguimiento hasta que alguien responde",
+     "Escalamiento según sus reglas si nadie responde",
      "Registro de eventos con hora para la policía y la aseguradora"
     ]
    },
@@ -1172,14 +1193,12 @@ var T = {
   "esSw": "Software",
   "esHw": "Arriendo de equipos",
   "esSetup": "Instalación única",
-  "esMin": "Se aplica el mínimo de $500/mes.",
-  "esFee": "Cargo por resultados de Cobrar: se cotiza.",
   "esBuy": "¿Prefiere comprar los equipos? Costo +15 %, se cotiza.",
   "esTax": "CAD, más impuestos. Los reefers incluyen Proteger + Cumplir. Puesta en marcha cotizada.",
   "esCta": "Enviarme esta cotización",
   "plT": "Piloto de 90 días",
   "plPrice": "$1.490 + impuestos",
-  "plD": "Hasta 5 activos (máx. 2 conectores de frío) por 90 días. Puesta en marcha, equipos, instalación y todos los módulos incluidos. Si continúa, no paga puesta en marcha: el piloto ya la cubre. Sin obligación después del piloto.",
+  "plD": "Hasta 5 activos (máx. 2 conectores de frío) por 90 días. Puesta en marcha, equipos, instalación y todos los módulos incluidos. Si continúa, no paga puesta en marcha: el piloto ya la cubre. Sin obligación después del piloto. El informe del piloto es suyo en cualquier caso.",
   "foT": "Programa de flotas fundadoras",
   "foD": "10 flotas de Ontario: 15 % de descuento por 12 meses, prioridad en reglas a medida y línea directa con nuestro equipo.",
   "foGive": "A cambio: un caso de estudio con sus resultados (con nombre o anónimo) y dos llamadas de referencia al año.",
@@ -1193,11 +1212,11 @@ var T = {
    "Ninguno"
   ],
   "tm": "WhatsApp es una marca de su respectivo dueño.",
-  "dgAlt": "Cómo funciona CapacityOn: 1 instalar sensores de GPS, puerta y temperatura o usar su ELD; 2 rastrear datos en vivo; 3 ver mapas, gráficos y registros; 4 actuar: un agente de IA llama al chofer, despacho recibe una alerta, el BOL, el POD y los demás documentos quedan guardados y disponibles en la app, y la factura sale con prueba; 5 valor: alerta de robo en minutos, registros listos para auditoría, cargos cobrados con prueba, descarga segura de documentos 24/7.",
+  "dgAlt": "Cómo funciona CapacityOn: 1 instalar sensores de GPS, puerta y temperatura o usar su ELD; 2 rastrear datos en vivo; 3 ver mapas, gráficos y registros; 4 actuar: el chofer y despacho reciben alertas, el BOL, el POD y otros documentos quedan guardados y disponibles en la app, y las líneas de cargo se preparan con prueba para su factura; 5 valor: reaccionar a un robo en minutos, registros listos para auditorías, cargos cobrados con prueba, descarga segura de documentos cuando quiera.",
   "dg1": "INSTALAR",
   "dg1s": "GPS · puerta · temp., o su ELD",
   "dg2": "RASTREAR",
-  "dg2s": "Datos en vivo, 24/7",
+  "dg2s": "Datos en vivo",
   "dg3": "VER",
   "dg3s": "Mapa, gráficos, registros",
   "dg4": "ACTUAR",
@@ -1206,10 +1225,10 @@ var T = {
   "dgDoor": "PUERTA",
   "dgCloud": "NUBE",
   "dgActs": [
-   "Agente IA llama al chofer",
+   "Alerta al chofer",
    "Alerta a despacho",
    "BOL, POD + docs en la app",
-   "Factura + prueba enviada"
+   "Cargo + prueba para facturar"
   ],
   "dgVals": [
    {
@@ -1226,7 +1245,7 @@ var T = {
    },
    {
     "tag": "DOCUMENTOS",
-    "t": "Descarga segura 24/7"
+    "t": "Descarga segura, cuando quiera"
    }
   ],
   "dvT": "Equipos, solo si los necesita",
@@ -1249,7 +1268,7 @@ var T = {
    },
    {
     "n": "Conector de equipo de frío",
-    "u": "Lee el equipo (Carrier, Thermo King)",
+    "u": "Lee equipos Carrier; Thermo King vía termógrafo",
     "i": "$249",
     "r": "$45"
    },
@@ -1282,16 +1301,24 @@ var T = {
    }
   ],
   "fdSign": "El equipo de CapacityOn",
-  "micro": "Al enviar se abre su aplicación de correo con los datos completos.",
+  "micro": "Su solicitud llega directo a nuestro equipo.",
   "privacy": "Usamos sus datos solo para responder esta solicitud y nunca los vendemos.",
-  "sentT": "Casi listo",
-  "sentD": "Su aplicación de correo debería haberse abierto con su solicitud. Presione enviar ahí. Si no se abrió, escriba a",
+  "sentT": "Solicitud recibida",
+  "sentD": "Gracias. Respondemos en dos días hábiles. ¿Lo necesita antes? Escriba a",
   "mailSubj": "Solicitud de piloto CapacityOn",
   "req": "Obligatorio.",
   "pick": "Seleccionar…",
   "foot": "CapacityOn · Toronto, Ontario",
   "cold": "También conseguimos remolques y furgones refrigerados en el Gran Toronto.",
-  "srcT": "Referencias:"
+  "srcT": "Referencias:",
+  "ctaMicro": "30 minutos sobre su flota. Sin costo ni compromiso.",
+  "privLink": "Política de privacidad",
+  "sending": "Enviando…",
+  "mailT": "Casi listo",
+  "mailD": "Su aplicación de correo debería haberse abierto con su solicitud. Presione enviar ahí. Si no se abrió, escriba a",
+  "navUc": "Casos de uso",
+  "navPl": "Piloto",
+  "navFaq": "Preguntas"
  }
 };
 var self = this;
@@ -1352,17 +1379,34 @@ var dgActs = t.dgActs.map(function (x, i) { return { t: x, ic: actIc[i], y: Stri
 var valIc = [DGI.shield, DGI.temp, DGI.bill, DGI.folder], valC = ["#F87171", "#34D399", "#FB923C", "#7CC6E8"];
 var dgVals = t.dgVals.map(function (x, i) { return { tag: x.tag, t: x.t, ic: valIc[i], c: valC[i], y: String(478 + i * 44), top: ((478 + i * 44 + 6.5) / 6.56).toFixed(3) + "%" }; });
 var dgSteps = [{ n: "1", t: t.dg1, d: t.dg1s }, { n: "2", t: t.dg2, d: t.dg2s }, { n: "3", t: t.dg3, d: t.dg3s }, { n: "4", t: t.dg4, d: t.dg4s }, { n: "5", t: t.dg5, d: t.dgVals.map(function (x) { return x.t; }).join(" · ") }];
-var sent = st.sent === true;
+var sent = st.sent === "ok";
+var viaMail = st.sent === "mail";
+var PRIV = { en: "/privacy/", fr: "/fr/confidentialite/", es: "/es/privacidad/" };
 var send = function (ev) {
+if (st.busy) { return; }
 var v = function (id) { try { var el = document.getElementById(id); return el && el.value ? String(el.value).trim() : ""; } catch (e) { return ""; } };
 var checks = function (name) { try { return Array.prototype.map.call(document.querySelectorAll('input[name="' + name + '"]:checked'), function (el) { return el.value; }).join(", "); } catch (e) { return ""; } };
 var name = v("f-name"), co = v("f-co"), contact = v("f-contact");
 if (!name || !co || contact.length < 5) { self.setState({ err: true }); return; }
-var body = [t.fName + ": " + name, t.fCompany + ": " + co, t.fContact + ": " + contact, t.fTrucks + ": " + v("f-trucks"), t.fNeed + ": " + checks("need"), t.fProv + ": " + v("f-prov"), "", v("f-more")].join("\n");
-try { window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(t.mailSubj + " · " + co) + "&body=" + encodeURIComponent(body); } catch (e) {}
-self.setState({ sent: true, err: false });
+if (v("f-hp")) { self.setState({ sent: "ok", err: false }); return; }
+var fields = [[t.fName, name], [t.fCompany, co], [t.fContact, contact], [t.fTrucks, v("f-trucks")], [t.fNeed, checks("need")], [t.fProv, v("f-prov")], [t.fMore, v("f-more")]];
+var subject = t.mailSubj + " · " + co;
+var mailto = function () {
+var body = fields.map(function (f) { return f[0] + ": " + f[1]; }).join("\n");
+try { window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body); } catch (e) {}
+self.setState({ sent: "mail", busy: false, err: false });
 };
-return { t: t, dgActs: dgActs, dgVals: dgVals, dgSteps: dgSteps, mods: mods, est: est, estIn: estIn, estUpd: estUpd, estSend: estSend, h1L: h1L, langs: langs, steps: steps, ucs: ucs, alerts: alerts, stats: stats, sent: sent, notSent: !sent, err: st.err === true, send: send };
+var data = { _subject: subject, _template: "table", _captcha: "false", lang: lang, page: location.href };
+fields.forEach(function (f) { data[f[0]] = f[1]; });
+self.setState({ busy: true, err: false });
+try {
+fetch("https://formsubmit.co/ajax/" + EMAIL, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+.then(function (r) { return r.json(); })
+.then(function (j) { if (j && (j.success === true || j.success === "true")) { self.setState({ sent: "ok", busy: false }); } else { mailto(); } })
+.catch(function () { mailto(); });
+} catch (e) { mailto(); }
+};
+return { t: t, dgActs: dgActs, dgVals: dgVals, dgSteps: dgSteps, mods: mods, est: est, estIn: estIn, estUpd: estUpd, estSend: estSend, h1L: h1L, langs: langs, steps: steps, ucs: ucs, alerts: alerts, stats: stats, sent: sent, viaMail: viaMail, notSent: !sent && !viaMail, privUrl: PRIV[lang], sendLabel: st.busy ? t.sending : t.sendL, err: st.err === true, send: send };
 }
 }
 
