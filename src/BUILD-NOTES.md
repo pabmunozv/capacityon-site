@@ -1,3 +1,20 @@
+# v12 (27-nov-2026): approved value messaging
+
+Approved by the owner on 27-nov-2026 (doc "CapacityOn — Casos de uso y propuesta de valor (consolidado)"). Applied with `src/patch_v12.py`; edit `src/Main.dc.html` directly from now on.
+
+1. No "ELD" anywhere (EN/ES) and no "DCE" (FR): replaced by "telematics or GPS" / "télématique ou GPS" / "telemática o GPS", including the privacy pages. The form field id `e-eld` is internal only.
+2. Hero subtitle adds "one record per load" (EN/FR/ES).
+3. Use cases: 3 → 5 ("Five places to start").
+   - Know when assets move: adds the delay alert (ETA from the truck's current location vs. the appointment time, sent to dispatch).
+   - Bill every extra charge: the clock starts at the appointment time under the rate confirmation; adds layover; we no longer "notify the broker" — the start-of-detention notice is ready for the client's dispatcher to send (consistent with "we never contact your customers about payment").
+   - New: "Invoice checked before it goes out" (+$19/truck/mo, part of Bill).
+   - New: "Loads coordinated, not chased" (included in the 90-day pilot; packaging after the pilot to be decided).
+4. Form "what to solve first" adds "Invoice checks and load coordination".
+5. Footer line "We also source cooler trailers and reefer vans" removed (off-thesis).
+
+## How to rebuild (v12)
+Build inputs live under /home/claude/build: project/Main.dc.html, src/runtime.js, fonts/<family>/files/*.woff2 (from assets/fonts), logo/ (favicon.svg → capacityon-icon.svg, favicon-32.png, apple-touch-icon.png → capacityon-icon-192.png, assets/icon-512.png → capacityon-icon-512.png), shared-record.svg. Run `python3 src/build.py`, `python3 src/privacy.py`, `python3 src/prerender.py`, then copy dist/ into the repo root.
+
 # CapacityOn website v11.2: build notes (26-nov-2026)
 
 Source of truth for the copy and the template: `code/Main.dc.v11.2.html` (this project). The build scripts live in `code/capacityon-website-source.zip`, under web/src. Pages are rendered with the privacy-page generator (`code/privacy.py`).

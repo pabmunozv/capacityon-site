@@ -7,7 +7,7 @@ PAGES = {
   updated="Last updated: November 26, 2026", back="← Back to CapacityOn",
   body=[
    ("Who we are", "CapacityOn (\"we\") is based in Toronto, Ontario. Contact for any privacy question: contact@capacityon.com."),
-   ("What we collect on this website", "Only what you type in the request form: your name, company, email or phone, fleet size, what you want to solve, your current GPS or ELD provider and any message. This website uses no cookies, no analytics and no advertising trackers."),
+   ("What we collect on this website", "Only what you type in the request form: your name, company, email or phone, fleet size, what you want to solve, your current GPS or telematics provider and any message. This website uses no cookies, no analytics and no advertising trackers."),
    ("Why we use it", "To answer your request, book a call and prepare a pilot proposal. We do not sell your details, and we do not add you to marketing lists without your consent."),
    ("Who processes it for us", "The form is delivered to our mailbox through FormSubmit (formsubmit.co), and our email is hosted by Google Workspace. The site is hosted by GitHub Pages, which may log visitor IP addresses for security. These providers may process data outside Canada, including in the United States. If the form service is not available, the form opens your own email app instead."),
    ("How long we keep it", "As long as needed to answer you and follow up. If we do not start working together, we delete your request within 24 months, or sooner if you ask."),
@@ -19,7 +19,7 @@ PAGES = {
   updated="Dernière mise à jour : 26 novembre 2026", back="← Retour à CapacityOn",
   body=[
    ("Qui nous sommes", "CapacityOn (« nous ») est situé à Toronto (Ontario). Pour toute question sur la confidentialité : contact@capacityon.com."),
-   ("Ce que nous recueillons sur ce site", "Uniquement ce que vous saisissez dans le formulaire : votre nom, votre entreprise, votre courriel ou téléphone, la taille de votre flotte, ce que vous voulez régler, votre fournisseur GPS ou DCE actuel et votre message. Ce site n'utilise ni témoins (cookies), ni outils d'analyse, ni traceurs publicitaires."),
+   ("Ce que nous recueillons sur ce site", "Uniquement ce que vous saisissez dans le formulaire : votre nom, votre entreprise, votre courriel ou téléphone, la taille de votre flotte, ce que vous voulez régler, votre fournisseur GPS ou télématique actuel et votre message. Ce site n'utilise ni témoins (cookies), ni outils d'analyse, ni traceurs publicitaires."),
    ("Pourquoi nous les utilisons", "Pour répondre à votre demande, fixer un appel et préparer une proposition de projet pilote. Nous ne vendons pas vos renseignements et ne vous ajoutons à aucune liste de marketing sans votre consentement."),
    ("Qui les traite pour nous", "Le formulaire est transmis à notre boîte de réception par FormSubmit (formsubmit.co), et notre courriel est hébergé par Google Workspace. Le site est hébergé par GitHub Pages, qui peut enregistrer l'adresse IP des visiteurs pour des raisons de sécurité. Ces fournisseurs peuvent traiter des données hors du Canada, notamment aux États-Unis. Si le service de formulaire n'est pas disponible, le formulaire ouvre plutôt votre propre application de courriel."),
    ("Durée de conservation", "Le temps nécessaire pour vous répondre et assurer le suivi. Si nous ne commençons pas à travailler ensemble, nous supprimons votre demande dans un délai de 24 mois, ou plus tôt si vous le demandez."),
@@ -31,7 +31,7 @@ PAGES = {
   updated="Última actualización: 26 de noviembre de 2026", back="← Volver a CapacityOn",
   body=[
    ("Quiénes somos", "CapacityOn (\"nosotros\") está en Toronto, Ontario. Para cualquier consulta de privacidad: contact@capacityon.com."),
-   ("Qué recopilamos en este sitio", "Solo lo que usted escribe en el formulario: nombre, empresa, correo o teléfono, tamaño de la flota, qué quiere resolver, su proveedor actual de GPS o ELD y su mensaje. Este sitio no usa cookies, ni analítica, ni rastreadores publicitarios."),
+   ("Qué recopilamos en este sitio", "Solo lo que usted escribe en el formulario: nombre, empresa, correo o teléfono, tamaño de la flota, qué quiere resolver, su proveedor actual de GPS o telemática y su mensaje. Este sitio no usa cookies, ni analítica, ni rastreadores publicitarios."),
    ("Para qué lo usamos", "Para responder su solicitud, agendar una llamada y preparar una propuesta de piloto. No vendemos sus datos ni lo agregamos a listas de marketing sin su consentimiento."),
    ("Quién los procesa por nosotros", "El formulario llega a nuestro correo a través de FormSubmit (formsubmit.co), y nuestro correo está alojado en Google Workspace. El sitio está alojado en GitHub Pages, que puede registrar la dirección IP de los visitantes por seguridad. Estos proveedores pueden procesar datos fuera de Canadá, incluso en Estados Unidos. Si el servicio de formulario no está disponible, el formulario abre su propia aplicación de correo."),
    ("Cuánto tiempo los guardamos", "El tiempo necesario para responderle y hacer seguimiento. Si no empezamos a trabajar juntos, borramos su solicitud dentro de 24 meses, o antes si lo pide."),
