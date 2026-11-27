@@ -1,3 +1,7 @@
+# v12.2 (27-nov-2026): coordination is part of Protect
+
+Owner decision 27-nov-2026: "Loads coordinated, not chased" is included in Protect ($39/asset/mo); its value is also cited in Bill (the confirmed appointment starts the detention clock). Protect bullets add delay alerts and load coordination. Applied with `src/patch_v12c.py`.
+
 # v12.1 (27-nov-2026): pilot price not published
 
 Owner decision 27-nov-2026: the pilot card no longer shows a number. It reads "Quoted after a free review" (FR/ES equivalents); the pilot is priced after a free 30-minute review of the fleet's assets and data. Internal floor: $1,490, adjusted to the asset mix (not published). Module prices, device table and calculator stay public. Applied with `src/patch_v12b.py`.
