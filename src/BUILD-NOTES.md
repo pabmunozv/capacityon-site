@@ -14,13 +14,13 @@ Source of truth for the copy and the template: `code/Main.dc.v11.2.html` (this p
    - A `_honey` honeypot field.
    - A mailto fallback if FormSubmit fails or is not activated yet.
 
-   **The first real submission sends an activation email to contact@. Pablo must click it.**
+   **The first real submission sends an activation email to contact@. Someone on the team must click the link.**
 3. Single CTA "Book a 30-min fleet review" (FR/ES equivalents), with the secondary CTA "See pricing".
    - Nav links: Use cases, Pilot, Pricing, FAQ. They are hidden on mobile.
    - The pilot section now comes before pricing.
    - Pilot text adds "the pilot report is yours either way".
 4. Privacy policy pages: /privacy/, /fr/confidentialite/, /es/privacidad/. They are linked from the form and the footer, and listed in the sitemap.
-   - Analytics: Cloudflare Web Analytics was chosen. Waiting for Pablo's account and site token. When it arrives, update the privacy policy, because it currently says "no analytics".
+   - Analytics: Cloudflare Web Analytics was chosen. Waiting for the account and site token. When it arrives, update the privacy policy, because it currently says "no analytics".
 
 ## How to rebuild
 - `python3 patch.py` is the one-off script that applied these edits to the v11.1 source. From now on, edit Main.dc.v11.2.html directly.
