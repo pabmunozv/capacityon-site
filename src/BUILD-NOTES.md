@@ -2,7 +2,7 @@
 
 Applied with `src/patch_v12d.py` plus a follow-up edit (new FAQ moved after "What happens after the pilot?"; renewal answer says "renew for another 12 months, or ask us about other terms", since month-to-month is quote-only).
 1. Calculator: removed "Prefer to buy devices? Cost +15%" (devices stay CapacityOn's).
-2. Device note: "12-month term. Devices stay ours: we maintain and replace them when needed."
+2. Device note (owner wording): "All prices plus tax. 12-month term. We maintain and replace them when needed."
 3. Bill bullets: "Notices ready on time for your dispatcher" (not "sent"); added "Invoice checked before it goes out".
 4. FAQ "What does it do on its own?": notices to customers are drafted for the client's team to send.
 5. Comply use case: checks the BOL instruction (e.g. Protect from freezing) and assigned equipment before dispatch.
