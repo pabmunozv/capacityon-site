@@ -346,8 +346,8 @@ var T = {
    "$39/asset/mo",
    "+$35/reefer/mo",
    "+$19/truck/mo",
-   "+$19/truck/mo (Bill)",
-   "$39/asset/mo (Protect)"
+   "Included in Bill ($19/truck/mo)",
+   "Included in Protect ($39/asset/mo)"
   ],
   "prTag": "Founding prices 2026–27",
   "prT": "Simple pricing",
@@ -771,8 +771,8 @@ var T = {
    "39 $/actif/mois",
    "+35 $/remorque frigo/mois",
    "+19 $/camion/mois",
-   "+19 $/camion/mois (Facturer)",
-   "39 $/actif/mois (Protéger)"
+   "Inclus dans Facturer (19 $/camion/mois)",
+   "Inclus dans Protéger (39 $/actif/mois)"
   ],
   "prTag": "Prix fondateurs 2026–27",
   "prT": "Prix simples",
@@ -1196,8 +1196,8 @@ var T = {
    "$39/activo/mes",
    "+$35/reefer/mes",
    "+$19/camión/mes",
-   "+$19/camión/mes (Cobrar)",
-   "$39/activo/mes (Proteger)"
+   "Incluido en Cobrar ($19/camión/mes)",
+   "Incluido en Proteger ($39/activo/mes)"
   ],
   "prTag": "Precios fundadores 2026–27",
   "prT": "Precios claros",

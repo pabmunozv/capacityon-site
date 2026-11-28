@@ -1,3 +1,7 @@
+# v12.4 (28-nov-2026): included-price labels
+
+Owner request: the cards "Invoice checked before it goes out" and "Loads coordinated, not chased" now read "Included in Bill ($19/truck/mo)" and "Included in Protect ($39/asset/mo)" (FR/ES equivalents), so they don't look like extra fees.
+
 # v12.3 (28-nov-2026): owner-approved review fixes
 
 Applied with `src/patch_v12d.py` plus a follow-up edit (new FAQ moved after "What happens after the pilot?"; renewal answer says "renew for another 12 months, or ask us about other terms", since month-to-month is quote-only).
