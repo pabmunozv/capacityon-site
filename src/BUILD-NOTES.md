@@ -1,3 +1,14 @@
+# v12.3 (28-nov-2026): owner-approved review fixes
+
+Applied with `src/patch_v12d.py` plus a follow-up edit (new FAQ moved after "What happens after the pilot?"; renewal answer says "renew for another 12 months, or ask us about other terms", since month-to-month is quote-only).
+1. Calculator: removed "Prefer to buy devices? Cost +15%" (devices stay CapacityOn's).
+2. Device note: "12-month term. Devices stay ours: we maintain and replace them when needed."
+3. Bill bullets: "Notices ready on time for your dispatcher" (not "sent"); added "Invoice checked before it goes out".
+4. FAQ "What does it do on its own?": notices to customers are drafted for the client's team to send.
+5. Comply use case: checks the BOL instruction (e.g. Protect from freezing) and assigned equipment before dispatch.
+6. New FAQ "What happens after 12 months?" (rent continues; covers connectivity, maintenance and replacement; price fixed for the term). The free refresh on renewal stays an offer, not published.
+7. How it works subtitle: "Three steps for you, five behind the scenes."
+
 # v12.2 (27-nov-2026): coordination is part of Protect
 
 Owner decision 27-nov-2026: "Loads coordinated, not chased" is included in Protect ($39/asset/mo); its value is also cited in Bill (the confirmed appointment starts the detention clock). Protect bullets add delay alerts and load coordination. Applied with `src/patch_v12c.py`.
