@@ -59,10 +59,10 @@ META = {
                title="Fleet Data That Bills, Complies & Protects | CapacityOn",
                desc="CapacityOn turns your fleet's GPS, door and reefer data into action: theft alerts, cold-chain records, charges billed with proof. $39/asset/mo."),
     "fr": dict(path="/fr/", hreflang="fr-CA", og="fr_CA",
-               title="Suivi de remorques et chaîne du froid | CapacityOn",
+               title="Données de flotte : facturer, se conformer, protéger | CapacityOn",
                desc="Vos données GPS, porte et température en actions : alertes de vol, registres de la chaîne du froid et frais accessoires facturés avec preuves. Ontario."),
     "es": dict(path="/es/", hreflang="es", og="es_ES",
-               title="Datos de flota que facturan y protegen | CapacityOn",
+               title="Datos de flota que facturan, cumplen y protegen | CapacityOn",
                desc="CapacityOn convierte el GPS, puertas y temperatura de su flota en acciones: alertas de robo, cadena de frío y cargos extra cobrados con prueba. Ontario."),
 }
 alts = "".join(f'<link rel="alternate" hreflang="{m["hreflang"]}" href="{BASE}{m["path"]}">\n' for m in META.values())

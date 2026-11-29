@@ -66,3 +66,20 @@ Source of truth for the copy and the template: `code/Main.dc.v11.2.html` (this p
 - `python3 patch.py` is the one-off script that applied these edits to the v11.1 source. From now on, edit Main.dc.v11.2.html directly.
 - Then run `python3 src/build.py` and `python3 src/prerender.py`.
 - Copy `dist/` into the repo, commit and push. GitHub Pages deploys within about 1 minute.
+
+## v13 (28-nov-2026): changes accepted from the IAsistente review CAPON-2026-001
+- **Telematics (C6):** "where your contract allows".
+- **No telematics (S1, C4):** drivers check in by phone with a photo. Location is saved only at check-in, never in the background.
+- **"Coming" labels:**
+  - C7: live location and delay alerts.
+  - C8: TONU, layover, storage and the invoice check.
+  - C10: WhatsApp. Owner alerts now go by email or SMS.
+- **C5:** "evidence pack" replaces "claim packet".
+- **C2:** the Bill alert reads "notice ready for your dispatcher".
+- **C1:** the pilot can start with Bill alone, with no devices.
+- **S5:** stat now reads "Fewer than half (45.3%)…", plus the frequency line from the same Truck News survey (24-sep-2025, n=401).
+- **S7:** FR and ES titles aligned with EN.
+- **S8:** FormSubmit `_blacklist`.
+- **S9:** button reads "Add this estimate to my request".
+- **S11:** Spanish uses "alquiler", not "arriendo".
+- Patch script: `src/patch_v13.py`.

@@ -131,11 +131,11 @@ var T = {
   "h1": "Save money. Stay compliant. Bill every charge.",
   "sub": "CapacityOn turns your GPS, trackers and temperature sensors into one record per load, and into action: alerts that get followed up, records ready for audits, and extra charges billed with proof. You approve.",
   "bullets": [
-   "Works with your GPS or telematics, or our sensors",
+   "Works with your telematics where your contract allows, our sensors, or your drivers' phones",
    "You approve anything that bills",
    "No 3-year contract"
   ],
-  "phAlt": "Example phone feed with three alerts. Protect: trailer 53-112 door opened at 2:14 AM in a Mississauga yard with no load scheduled; owner alerted. Comply: reefer T-08 at 7.4 °C, set 2 to 4 °C, for 18 minutes; driver and dispatch alerted; excursion logged. Bill: unit 214 at Brampton DC past free time; broker notified; detention 2 h 15 min = $168.75 waiting for approval.",
+  "phAlt": "Example phone feed with three alerts. Protect: trailer 53-112 door opened at 2:14 AM in a Mississauga yard with no load scheduled; owner alerted. Comply: reefer T-08 at 7.4 °C, set 2 to 4 °C, for 18 minutes; driver and dispatch alerted; excursion logged. Bill: unit 214 at Brampton DC past free time; notice ready for dispatch; detention 2 h 15 min = $168.75 waiting for approval.",
   "phCap": "Example · simulated data",
   "pbT": "Your trucks already produce the data. Most of it never turns into action.",
   "pbSub": "Alerts come too late, temperature records are missing when an audit or claim arrives, and extra charges go unbilled. Each one costs money.",
@@ -154,8 +154,8 @@ var T = {
    },
    {
     "p": "Bill",
-    "n": "45.3%",
-    "d": "of Canadian drivers surveyed say they get paid for detention.",
+    "n": "Fewer than half",
+    "d": "of Canadian drivers surveyed (45.3%) say they get paid for detention, and over half say detention happens frequently or almost always.",
     "s": "Truck News reader survey, Sept 2025, n=401 ³"
    }
   ],
@@ -164,7 +164,7 @@ var T = {
   "steps": [
    {
     "t": "Connect",
-    "d": "Use your GPS or telematics data, or install our trackers and sensors. We do the setup."
+    "d": "Use your GPS or telematics data where your provider allows it, install our trackers and sensors, or start with driver check-ins on the phone. We confirm the best path on the review."
    },
    {
     "t": "We watch and act",
@@ -175,7 +175,7 @@ var T = {
     "d": "Anything that bills or pays waits for your OK. Records and packets are filed by load."
    }
   ],
-  "bNote": "Works alongside your current GPS or telematics.",
+  "bNote": "Works alongside your current GPS or telematics where your contract allows it. We confirm it on the review.",
   "pT": "Founding fleet pilot: 90 days",
   "pSub": "CapacityOn is new. We are looking for our first Ontario fleets, and you work directly with our team.",
   "ps": [
@@ -210,7 +210,7 @@ var T = {
    },
    {
     "q": "Do I need new hardware?",
-    "a": "Not always. If your GPS or telematics data can be shared, we start with it. If not, we install devices certified for use in Canada (ISED): one install fee (from $59) and a monthly rent from $10 on a 12-month term."
+    "a": "Not always. If your GPS or telematics data can be shared under your contract, we start with it. With no telematics, drivers tap arrival and departure with a photo in our app; the phone's location is saved only at that moment, never in the background. Otherwise we install devices certified for use in Canada (ISED): one install fee (from $59) and a monthly rent from $10 on a 12-month term."
    },
    {
     "q": "How long is the contract?",
@@ -277,7 +277,7 @@ var T = {
    },
    {
     "tag": "Bill",
-    "m": "Unit 214 at Brampton DC: free time ended 9:58 AM. Broker notified. Detention 2 h 15 min = $168.75 at your rate. Approve?",
+    "m": "Unit 214 at Brampton DC: free time ended 9:58 AM. Notice ready for your dispatcher. Detention 2 h 15 min = $168.75 at your rate. Approve?",
     "time": "12:14 PM"
    }
   ],
@@ -293,9 +293,9 @@ var T = {
     "tag": "Protect & act",
     "t": "Know when assets move",
     "when": "A door opens or a trailer moves outside approved hours, or a truck is running late for its appointment.",
-    "act": "Alert the owner by WhatsApp, escalate by your rules if there is no answer, and share the live location. When the ETA from the truck's current location passes the appointment time, we alert dispatch before the load is late.",
+    "act": "Alert the owner by email or SMS (WhatsApp coming) and escalate by your rules if there is no answer. Coming: live location sharing, and delay alerts to dispatch when the ETA from the truck's current location passes the appointment time.",
     "get": "Minutes to react, not the next morning.",
-    "proof": "a time-stamped event log for police and your insurer, plus the GPS position and ETA behind every delay alert."
+    "proof": "a time-stamped event log for police and your insurer."
    },
    {
     "tag": "Stay compliant",
@@ -309,13 +309,13 @@ var T = {
     "tag": "Get paid",
     "t": "Bill every extra charge",
     "when": "A truck passes free time at a dock, waits overnight, or a load is cancelled after dispatch.",
-    "act": "Start the clock at the appointment time under your rate confirmation and draft the detention, layover, TONU or storage line. The start-of-detention notice is ready for your dispatcher to send.",
+    "act": "Start the detention clock at the appointment time under your rate confirmation and draft the line. The start-of-detention notice is ready for your dispatcher to send. Layover, TONU and storage lines: coming.",
     "get": "Charges billed with proof, after your approval.",
-    "proof": "appointment confirmation, geofence in and out times, cancellation time and the rate confirmation clause."
+    "proof": "appointment confirmation, in and out times from your GPS or the driver's check-in with photo, and the rate confirmation clause."
    },
    {
     "tag": "Get paid",
-    "t": "Invoice checked before it goes out",
+    "t": "Invoice checked before it goes out (coming)",
     "when": "A load is delivered and its invoice is ready to send.",
     "act": "Check totals, provincial tax, the fuel surcharge for the pickup week, weight breaks and duplicates, and match the appointment, BOL, packing slip and POD.",
     "get": "Invoices right the first time, with fewer rejections.",
@@ -358,10 +358,10 @@ var T = {
     "name": "Protect",
     "price": "$39",
     "unit": "/asset/mo + tax",
-    "note": "Same price with your telematics or GPS data or with our devices.",
+    "note": "Same price with your telematics or GPS data (where your contract allows) or with our devices.",
     "bul": [
      "Theft, door and movement alerts",
-     "Delay alerts and load coordination: appointments, ETA, PO checks",
+     "Delay alerts (coming) and load coordination: appointments, ETA, PO checks",
      "Escalation by your rules if no one answers",
      "Time-stamped event log for police and insurers"
     ]
@@ -383,11 +383,12 @@ var T = {
     "name": "Bill",
     "price": "+$19",
     "unit": "/truck/mo + tax",
-    "note": "Flat per truck, with unlimited claim packets. No per-claim charges.",
+    "note": "Flat per truck, with unlimited evidence packs. No per-load charges.",
     "bul": [
-     "Detention, TONU, layover and storage documented",
-     "Invoice checked before it goes out",
-     "Notices ready on time for your dispatcher, claim packets ready",
+     "Detention documented, with the line drafted",
+     "TONU, layover and storage (coming)",
+     "Invoice check before it goes out (coming)",
+     "Notices ready on time for your dispatcher, evidence packs ready",
      "You invoice and get paid in your own name"
     ]
    }
@@ -422,10 +423,10 @@ var T = {
   "esSetup": "One-time setup",
   "esBuy": "Prefer to buy devices? Cost +15%, quoted.",
   "esTax": "CAD, plus tax. Reefers include Protect + Comply. Setup quoted for your fleet.",
-  "esCta": "Send me this quote",
+  "esCta": "Add this estimate to my request",
   "plT": "90-day pilot",
   "plPrice": "Quoted after a free review",
-  "plD": "Up to 5 assets (max. 2 reefer connectors) for 90 days. Setup, devices, installs and all modules included. We price it after a free 30-minute review of your assets and data, so you pay for your fleet, not an average. Continue and there is no setup fee: the pilot already covers it. No obligation after the pilot. The pilot report is yours either way.",
+  "plD": "Up to 5 assets (max. 2 reefer connectors) for 90 days. Setup, devices, installs and all modules included. We price it after a free 30-minute review of your assets and data, so you pay for your fleet, not an average. Continue and there is no setup fee: the pilot already covers it. No obligation after the pilot. The pilot report is yours either way. Want to start with one problem? The pilot can start with Bill alone, with no devices.",
   "foT": "Founding Fleet Program",
   "foD": "10 Ontario fleets: 15% off for 12 months, priority on custom rules and a direct line to our team.",
   "foGive": "In return: a case study with your results (named or anonymous) and two reference calls a year.",
@@ -556,11 +557,11 @@ var T = {
   "h1": "Économisez. Restez conforme. Facturez tout.",
   "sub": "CapacityOn transforme votre GPS, vos traceurs et vos sondes de température en un dossier par chargement et en actions : alertes suivies jusqu'au bout, registres prêts pour les audits et frais accessoires facturés avec preuves. Vous approuvez.",
   "bullets": [
-   "Fonctionne avec votre GPS ou télématique, ou nos capteurs",
+   "Fonctionne avec votre télématique si votre contrat le permet, nos capteurs ou le téléphone de vos chauffeurs",
    "Vous approuvez tout ce qui est facturé",
    "Pas de contrat de 3 ans"
   ],
-  "phAlt": "Exemple de fil d'alertes sur téléphone. Protéger : porte de la remorque 53-112 ouverte à 2 h 14 dans une cour de Mississauga sans chargement prévu; propriétaire alerté. Conformité : groupe frigorifique T-08 à 7,4 °C, consigne 2 à 4 °C, pendant 18 minutes; écart consigné. Facturer : unité 214 au CD de Brampton au-delà du temps libre; courtier avisé; 2 h 15 d'attente, 168,75 $, en attente d'approbation.",
+  "phAlt": "Exemple de fil d'alertes sur téléphone. Protéger : porte de la remorque 53-112 ouverte à 2 h 14 dans une cour de Mississauga sans chargement prévu; propriétaire alerté. Conformité : groupe frigorifique T-08 à 7,4 °C, consigne 2 à 4 °C, pendant 18 minutes; écart consigné. Facturer : unité 214 au CD de Brampton au-delà du temps libre; avis prêt pour la répartition; 2 h 15 d'attente, 168,75 $, en attente d'approbation.",
   "phCap": "Exemple · données simulées",
   "pbT": "Vos camions produisent déjà les données. La plupart ne mènent à aucune action.",
   "pbSub": "Les alertes arrivent trop tard, les registres de température manquent lors d'un audit ou d'une réclamation, et les frais accessoires ne sont pas facturés. Chaque cas coûte de l'argent.",
@@ -579,8 +580,8 @@ var T = {
    },
    {
     "p": "Facturer",
-    "n": "45,3 %",
-    "d": "des chauffeurs canadiens sondés disent être payés pour le temps d'attente.",
+    "n": "Moins de la moitié",
+    "d": "des chauffeurs canadiens sondés (45,3 %) disent être payés pour le temps d'attente, et plus de la moitié disent que l'attente est fréquente ou presque systématique.",
     "s": "Sondage des lecteurs de Truck News, sept. 2025, n=401 ³"
    }
   ],
@@ -589,7 +590,7 @@ var T = {
   "steps": [
    {
     "t": "Connecter",
-    "d": "Utilisez les données de votre GPS ou télématique, ou installez nos traceurs et capteurs. Nous faisons la configuration."
+    "d": "Utilisez les données de votre GPS ou télématique si votre fournisseur le permet, installez nos traceurs et capteurs, ou commencez avec l'enregistrement des chauffeurs sur téléphone. Nous confirmons la meilleure option lors de l'évaluation."
    },
    {
     "t": "Nous surveillons et agissons",
@@ -600,7 +601,7 @@ var T = {
     "d": "Tout ce qui facture ou paie attend votre accord. Registres et dossiers sont classés par chargement."
    }
   ],
-  "bNote": "Fonctionne avec votre GPS ou télématique actuel.",
+  "bNote": "Fonctionne avec votre GPS ou télématique actuel si votre contrat le permet. Nous le confirmons lors de l'évaluation.",
   "pT": "Projet pilote pour flottes fondatrices : 90 jours",
   "pSub": "CapacityOn est nouveau. Nous cherchons nos premières flottes en Ontario, et vous travaillez directement avec notre équipe.",
   "ps": [
@@ -635,7 +636,7 @@ var T = {
    },
    {
     "q": "Ai-je besoin de nouveau matériel?",
-    "a": "Pas toujours. Si les données de votre GPS ou télématique peuvent être partagées, nous commençons avec elles. Sinon, nous installons des appareils homologués au Canada (ISDE) : des frais d'installation (dès 59 $) et une location mensuelle dès 10 $, sur 12 mois."
+    "a": "Pas toujours. Si les données de votre GPS ou télématique peuvent être partagées selon votre contrat, nous commençons avec elles. Sans télématique, les chauffeurs indiquent leur arrivée et leur départ avec une photo dans notre application; la position du téléphone est enregistrée seulement à ce moment, jamais en arrière-plan. Sinon, nous installons des appareils homologués au Canada (ISDE) : des frais d'installation (dès 59 $) et une location mensuelle dès 10 $, sur 12 mois."
    },
    {
     "q": "Quelle est la durée du contrat?",
@@ -702,7 +703,7 @@ var T = {
    },
    {
     "tag": "Facturer",
-    "m": "Unité 214 au CD Brampton : temps libre terminé à 9 h 58. Courtier avisé. Attente 2 h 15 = 168,75 $ à votre tarif. Approuver?",
+    "m": "Unité 214 au CD Brampton : temps libre terminé à 9 h 58. Avis prêt pour votre répartition. Attente 2 h 15 = 168,75 $ à votre tarif. Approuver?",
     "time": "12 h 14"
    }
   ],
@@ -718,9 +719,9 @@ var T = {
     "tag": "Protéger et agir",
     "t": "Sachez quand vos actifs bougent",
     "when": "Une porte s'ouvre ou une remorque bouge hors des heures prévues, ou un camion risque d'arriver en retard au rendez-vous.",
-    "act": "Alerte WhatsApp au propriétaire, escalade selon vos règles s'il ne répond pas, position en direct partagée. Quand l'ETA calculée depuis la position actuelle dépasse l'heure du rendez-vous, la répartition est avertie avant le retard.",
+    "act": "Alerte au propriétaire par courriel ou texto (WhatsApp bientôt) et escalade selon vos règles s'il ne répond pas. Bientôt : partage de la position en direct et alertes de retard à la répartition quand l'ETA dépasse l'heure du rendez-vous.",
     "get": "Quelques minutes pour réagir, pas le lendemain matin.",
-    "proof": "journal horodaté des événements pour la police et votre assureur, et position GPS et ETA de chaque alerte de retard."
+    "proof": "un journal horodaté pour la police et votre assureur."
    },
    {
     "tag": "Rester conforme",
@@ -734,13 +735,13 @@ var T = {
     "tag": "Être payé",
     "t": "Facturez chaque frais accessoire",
     "when": "Un camion dépasse le temps libre au quai, attend jusqu'au lendemain, ou un chargement est annulé après l'envoi.",
-    "act": "Le chrono part à l'heure du rendez-vous, selon votre confirmation de tarif, et nous préparons la ligne de temps d'attente, de nuitée, TONU ou entreposage. L'avis de début d'attente est prêt à être envoyé par votre répartition.",
+    "act": "Le chrono d'attente part à l'heure du rendez-vous, selon votre confirmation de tarif, et nous préparons la ligne. L'avis de début d'attente est prêt à être envoyé par votre répartition. Lignes de nuitée, TONU et entreposage : bientôt.",
     "get": "Des frais facturés avec preuves, après votre approbation.",
-    "proof": "confirmation du rendez-vous, heures d'entrée et de sortie, heure d'annulation et clause de la confirmation de tarif."
+    "proof": "confirmation du rendez-vous, heures d'entrée et de sortie selon votre GPS ou l'enregistrement du chauffeur avec photo, et clause de la confirmation de tarif."
    },
    {
     "tag": "Être payé",
-    "t": "Factures vérifiées avant l'envoi",
+    "t": "Factures vérifiées avant l'envoi (bientôt)",
     "when": "Un chargement est livré et sa facture est prête.",
     "act": "Vérification des totaux, des taxes selon la province, du supplément carburant de la semaine du ramassage, des paliers de poids et des doublons; rapprochement du rendez-vous, du connaissement, du bordereau d'emballage et de la preuve de livraison.",
     "get": "Des factures justes du premier coup, et moins de refus.",
@@ -783,10 +784,10 @@ var T = {
     "name": "Protéger",
     "price": "39 $",
     "unit": "/actif/mois + taxes",
-    "note": "Même prix avec les données de votre télématique ou GPS, ou avec nos appareils.",
+    "note": "Même prix avec les données de votre télématique ou GPS (si votre contrat le permet) ou avec nos appareils.",
     "bul": [
      "Alertes de vol, de porte et de mouvement",
-     "Alertes de retard et coordination : rendez-vous, ETA, bons de commande",
+     "Alertes de retard (bientôt) et coordination : rendez-vous, ETA, bons de commande",
      "Escalade selon vos règles si personne ne répond",
      "Journal horodaté pour la police et l'assureur"
     ]
@@ -808,11 +809,12 @@ var T = {
     "name": "Facturer",
     "price": "+19 $",
     "unit": "/camion/mois + taxes",
-    "note": "Prix fixe par camion, dossiers de réclamation illimités. Aucuns frais par réclamation.",
+    "note": "Prix fixe par camion, dossiers de preuves illimités. Aucuns frais par chargement.",
     "bul": [
-     "Temps d'attente, TONU, coucher et entreposage documentés",
-     "Facture vérifiée avant l'envoi",
-     "Avis prêts à temps pour votre répartition, dossiers prêts",
+     "Temps d'attente documenté, ligne préparée",
+     "TONU, nuitée et entreposage (bientôt)",
+     "Facture vérifiée avant l'envoi (bientôt)",
+     "Avis prêts à temps pour votre répartition, dossiers de preuves prêts",
      "Vous facturez et encaissez à votre nom"
     ]
    }
@@ -847,10 +849,10 @@ var T = {
   "esSetup": "Mise en place unique",
   "esBuy": "Vous préférez acheter les appareils? Coût +15 %, sur devis.",
   "esTax": "$ CA, taxes en sus. Les remorques frigo incluent Protéger + Conformité. Mise en place sur devis.",
-  "esCta": "M'envoyer cette estimation",
+  "esCta": "Ajouter cette estimation à ma demande",
   "plT": "Projet pilote de 90 jours",
   "plPrice": "Prix fixé après une évaluation gratuite",
-  "plD": "Jusqu'à 5 actifs (max. 2 connecteurs frigo) pendant 90 jours. Mise en place, appareils, installation et tous les modules inclus. Le prix est fixé après une évaluation gratuite de 30 minutes de vos actifs et de vos données : vous payez pour votre flotte, pas pour une moyenne. Si vous continuez, aucuns frais de mise en place : le projet pilote les couvre déjà. Aucune obligation après le projet pilote. Le rapport du projet pilote vous appartient dans tous les cas.",
+  "plD": "Jusqu'à 5 actifs (max. 2 connecteurs frigo) pendant 90 jours. Mise en place, appareils, installation et tous les modules inclus. Le prix est fixé après une évaluation gratuite de 30 minutes de vos actifs et de vos données : vous payez pour votre flotte, pas pour une moyenne. Si vous continuez, aucuns frais de mise en place : le projet pilote les couvre déjà. Aucune obligation après le projet pilote. Le rapport du projet pilote vous appartient dans tous les cas. Vous voulez commencer par un seul problème? Le projet pilote peut commencer avec Facturer seul, sans appareils.",
   "foT": "Programme flottes fondatrices",
   "foD": "10 flottes de l'Ontario : 15 % de rabais pendant 12 mois, priorité sur les règles sur mesure et ligne directe avec notre équipe.",
   "foGive": "En échange : une étude de cas avec vos résultats (nommée ou anonyme) et deux appels de référence par année.",
@@ -981,11 +983,11 @@ var T = {
   "h1": "Ahorre. Cumpla. Cobre cada cargo.",
   "sub": "CapacityOn convierte su GPS, rastreadores y sensores de temperatura en un registro por carga y en acción: alertas con seguimiento, registros listos para auditorías y cargos extra cobrados con prueba. Usted aprueba.",
   "bullets": [
-   "Funciona con su GPS o telemática, o con nuestros sensores",
+   "Funciona con su telemática si su contrato lo permite, con nuestros sensores o con el teléfono de sus choferes",
    "Usted aprueba todo lo que se cobra",
    "Sin contrato de 3 años"
   ],
-  "phAlt": "Ejemplo de alertas en el teléfono. Proteger: puerta del remolque 53-112 abierta a las 02:14 en un patio de Mississauga sin carga programada; se alertó al dueño. Cumplir: reefer T-08 a 7,4 °C, rango 2 a 4 °C, por 18 minutos; desvío registrado. Cobrar: unidad 214 en el CD de Brampton pasado el tiempo libre; bróker avisado; espera de 2 h 15 min, 168,75 dólares, esperando aprobación.",
+  "phAlt": "Ejemplo de alertas en el teléfono. Proteger: puerta del remolque 53-112 abierta a las 02:14 en un patio de Mississauga sin carga programada; se alertó al dueño. Cumplir: reefer T-08 a 7,4 °C, rango 2 a 4 °C, por 18 minutos; desvío registrado. Cobrar: unidad 214 en el CD de Brampton pasado el tiempo libre; aviso listo para despacho; espera de 2 h 15 min, 168,75 dólares, esperando aprobación.",
   "phCap": "Ejemplo · datos simulados",
   "pbT": "Sus camiones ya generan los datos. La mayoría nunca se convierte en acción.",
   "pbSub": "Las alertas llegan tarde, faltan registros de temperatura cuando llega una auditoría o un reclamo, y los cargos extra no se cobran. Cada caso cuesta dinero.",
@@ -1004,8 +1006,8 @@ var T = {
    },
    {
     "p": "Cobrar",
-    "n": "45,3 %",
-    "d": "de los choferes canadienses encuestados dice recibir pago por espera.",
+    "n": "Menos de la mitad",
+    "d": "de los choferes canadienses encuestados (45,3 %) dice recibir pago por espera, y más de la mitad dice que la espera ocurre con frecuencia o casi siempre.",
     "s": "Encuesta a lectores de Truck News, sept. 2025, n=401 ³"
    }
   ],
@@ -1014,7 +1016,7 @@ var T = {
   "steps": [
    {
     "t": "Conecte",
-    "d": "Use los datos de su GPS o telemática, o instale nuestros rastreadores y sensores. Nosotros configuramos."
+    "d": "Use los datos de su GPS o telemática si su proveedor lo permite, instale nuestros rastreadores y sensores, o parta con el registro de los choferes en el teléfono. Confirmamos la mejor opción en la revisión."
    },
    {
     "t": "Vigilamos y actuamos",
@@ -1025,7 +1027,7 @@ var T = {
     "d": "Todo lo que cobra o paga espera su OK. Registros y paquetes quedan archivados por carga."
    }
   ],
-  "bNote": "Funciona junto a su GPS o telemática actual.",
+  "bNote": "Funciona junto a su GPS o telemática actual si su contrato lo permite. Lo confirmamos en la revisión.",
   "pT": "Piloto para flotas fundadoras: 90 días",
   "pSub": "CapacityOn es nuevo. Buscamos nuestras primeras flotas en Ontario, y usted trabaja directamente con nuestro equipo.",
   "ps": [
@@ -1056,11 +1058,11 @@ var T = {
   "faqs": [
    {
     "q": "¿Cuánto cuesta?",
-    "a": "$39 por activo al mes, más Cumplir (+$35 por reefer) o Cobrar (+$19 por camión) si los necesita. Equipos solo si su telemática o GPS no comparte datos: una instalación y luego un arriendo mensual. Puesta en marcha desde $990. Todos los precios en CAD, más impuestos. Confirmamos su precio por escrito antes de instalar nada."
+    "a": "$39 por activo al mes, más Cumplir (+$35 por reefer) o Cobrar (+$19 por camión) si los necesita. Equipos solo si su telemática o GPS no comparte datos: una instalación y luego un alquiler mensual. Puesta en marcha desde $990. Todos los precios en CAD, más impuestos. Confirmamos su precio por escrito antes de instalar nada."
    },
    {
     "q": "¿Necesito hardware nuevo?",
-    "a": "No siempre. Si los datos de su GPS o telemática se pueden compartir, partimos con ellos. Si no, instalamos equipos certificados para Canadá (ISED): una instalación (desde $59) y un arriendo mensual desde $10, por 12 meses."
+    "a": "No siempre. Si los datos de su GPS o telemática se pueden compartir según su contrato, partimos con ellos. Sin telemática, los choferes marcan llegada y salida con una foto en nuestra app; la ubicación del teléfono se guarda solo en ese momento, nunca en segundo plano. Si no, instalamos equipos certificados para Canadá (ISED): una instalación (desde $59) y un alquiler mensual desde $10, por 12 meses."
    },
    {
     "q": "¿Cuánto dura el contrato?",
@@ -1072,7 +1074,7 @@ var T = {
    },
    {
     "q": "¿Qué pasa después de 12 meses?",
-    "a": "Puede renovar por otros 12 meses o pedirnos otras condiciones. El arriendo de equipos sigue: cubre conectividad, mantención y reemplazo cuando hace falta, porque los equipos siguen siendo nuestros. Su precio queda fijo durante su contrato."
+    "a": "Puede renovar por otros 12 meses o pedirnos otras condiciones. El alquiler de equipos sigue: cubre conectividad, mantención y reemplazo cuando hace falta, porque los equipos siguen siendo nuestros. Su precio queda fijo durante su contrato."
    },
    {
     "q": "Ya uso Samsara, Geotab u otro proveedor.",
@@ -1127,7 +1129,7 @@ var T = {
    },
    {
     "tag": "Cobrar",
-    "m": "Unidad 214 en CD Brampton: tiempo libre terminó 09:58. Bróker avisado. Espera 2 h 15 min = $168.75 a su tarifa. ¿Aprobar?",
+    "m": "Unidad 214 en CD Brampton: tiempo libre terminó 09:58. Aviso listo para su despacho. Espera 2 h 15 min = $168.75 a su tarifa. ¿Aprobar?",
     "time": "12:14"
    }
   ],
@@ -1143,9 +1145,9 @@ var T = {
     "tag": "Proteger y actuar",
     "t": "Sepa cuándo se mueven sus activos",
     "when": "Se abre una puerta o un remolque se mueve fuera del horario aprobado, o un camión va atrasado para su cita.",
-    "act": "Avisamos al dueño por WhatsApp, escalamos según sus reglas si no responde y compartimos la ubicación en vivo. Si la ETA desde la ubicación actual supera la hora de la cita, avisamos a despacho antes del atraso.",
+    "act": "Avisamos al dueño por correo o SMS (WhatsApp próximamente) y escalamos según sus reglas si no responde. Próximamente: ubicación en vivo y avisos de retraso a despacho cuando la ETA supera la hora de la cita.",
     "get": "Minutos para reaccionar, no a la mañana siguiente.",
-    "proof": "registro de eventos con hora para la policía y su aseguradora, más la posición GPS y la ETA de cada aviso de retraso."
+    "proof": "un registro de eventos con hora para la policía y su aseguradora."
    },
    {
     "tag": "Cumplir la norma",
@@ -1159,13 +1161,13 @@ var T = {
     "tag": "Cobrar",
     "t": "Cobre cada cargo extra",
     "when": "Un camión supera el tiempo libre en un andén, espera hasta el día siguiente, o se cancela una carga ya despachada.",
-    "act": "Corremos el reloj desde la hora de la cita según su confirmación de tarifa y preparamos la línea de espera, layover, TONU o almacenaje. El aviso de inicio de espera queda listo para que su despacho lo envíe.",
+    "act": "Corremos el reloj de espera desde la hora de la cita según su confirmación de tarifa y preparamos la línea. El aviso de inicio de espera queda listo para que su despacho lo envíe. Líneas de pernocta, TONU y almacenaje: próximamente.",
     "get": "Cargos cobrados con prueba, después de su aprobación.",
-    "proof": "confirmación de la cita, horas de entrada y salida, hora de cancelación y la cláusula de la confirmación de tarifa."
+    "proof": "confirmación de la cita, horas de entrada y salida según su GPS o el registro del chofer con foto, y la cláusula de la confirmación de tarifa."
    },
    {
     "tag": "Cobrar",
-    "t": "Factura revisada antes de enviarla",
+    "t": "Factura revisada antes de enviarla (próximamente)",
     "when": "Una carga se entrega y su factura está lista para enviar.",
     "act": "Revisamos sumas, impuesto por provincia, recargo de combustible de la semana del retiro, tramos de peso y facturas repetidas, y cruzamos cita, BOL, packing slip y POD.",
     "get": "Facturas bien a la primera, con menos rechazos.",
@@ -1181,7 +1183,7 @@ var T = {
    }
   ],
   "moreT": "Y más: tráiganos su problema",
-  "moreD": "Paquetes de factura el mismo día, remolques ociosos y control de patio, horas de equipo arrendado. Si sus camiones generan el dato, construimos la regla y la acción.",
+  "moreD": "Paquetes de factura el mismo día, remolques ociosos y control de patio, horas de equipo alquilado. Si sus camiones generan el dato, construimos la regla y la acción.",
   "moreCta": "Cuéntenos qué resolver",
   "fNeed": "¿Qué quiere resolver primero?",
   "needOpts": [
@@ -1208,10 +1210,10 @@ var T = {
     "name": "Proteger",
     "price": "$39",
     "unit": "/activo/mes + imp.",
-    "note": "Mismo precio con los datos de su telemática o GPS, o con nuestros equipos.",
+    "note": "Mismo precio con los datos de su telemática o GPS (si su contrato lo permite) o con nuestros equipos.",
     "bul": [
      "Alertas de robo, puerta y movimiento",
-     "Avisos de retraso y coordinación: citas, ETA, revisión de PO",
+     "Avisos de retraso (próximamente) y coordinación: citas, ETA, revisión de PO",
      "Escalamiento según sus reglas si nadie responde",
      "Registro de eventos con hora para la policía y la aseguradora"
     ]
@@ -1233,11 +1235,12 @@ var T = {
     "name": "Cobrar",
     "price": "+$19",
     "unit": "/camión/mes + imp.",
-    "note": "Precio fijo por camión, paquetes de reclamo ilimitados. Sin cargo por reclamo.",
+    "note": "Precio fijo por camión, paquetes de evidencia ilimitados. Sin cargo por carga.",
     "bul": [
-     "Espera, TONU, pernocta y almacenaje documentados",
-     "Factura revisada antes de enviarla",
-     "Avisos listos a tiempo para su despacho y paquetes de reclamo listos",
+     "Espera documentada, con la línea preparada",
+     "TONU, pernocta y almacenaje (próximamente)",
+     "Factura revisada antes de enviarla (próximamente)",
+     "Avisos listos a tiempo para su despacho y paquetes de evidencia listos",
      "Usted factura y cobra a su nombre"
     ]
    }
@@ -1265,17 +1268,17 @@ var T = {
   "esReef": "Remolques refrigerados",
   "esTat": "Remolques o equipos (rastreador)",
   "esBill": "Agregar Cobrar a los camiones",
-  "esRent": "Arrendar equipos",
+  "esRent": "Alquilar equipos",
   "esMo": "Mensual estimado",
   "esSw": "Software",
-  "esHw": "Arriendo de equipos",
+  "esHw": "Alquiler de equipos",
   "esSetup": "Instalación única",
   "esBuy": "¿Prefiere comprar los equipos? Costo +15 %, se cotiza.",
   "esTax": "CAD, más impuestos. Los reefers incluyen Proteger + Cumplir. Puesta en marcha cotizada.",
-  "esCta": "Enviarme esta cotización",
+  "esCta": "Agregar esta estimación a mi solicitud",
   "plT": "Piloto de 90 días",
   "plPrice": "Se cotiza tras una evaluación gratuita",
-  "plD": "Hasta 5 activos (máx. 2 conectores de frío) por 90 días. Puesta en marcha, equipos, instalación y todos los módulos incluidos. Lo cotizamos después de una evaluación gratuita de 30 minutos de sus activos y datos: usted paga por su flota, no por un promedio. Si continúa, no paga puesta en marcha: el piloto ya la cubre. Sin obligación después del piloto. El informe del piloto es suyo en cualquier caso.",
+  "plD": "Hasta 5 activos (máx. 2 conectores de frío) por 90 días. Puesta en marcha, equipos, instalación y todos los módulos incluidos. Lo cotizamos después de una evaluación gratuita de 30 minutos de sus activos y datos: usted paga por su flota, no por un promedio. Si continúa, no paga puesta en marcha: el piloto ya la cubre. Sin obligación después del piloto. El informe del piloto es suyo en cualquier caso. ¿Quiere empezar por un solo problema? El piloto puede partir solo con Cobrar, sin equipos.",
   "foT": "Programa de flotas fundadoras",
   "foD": "10 flotas de Ontario: 15 % de descuento por 12 meses, prioridad en reglas a medida y línea directa con nuestro equipo.",
   "foGive": "A cambio: un caso de estudio con sus resultados (con nombre o anónimo) y dos llamadas de referencia al año.",
@@ -1326,10 +1329,10 @@ var T = {
    }
   ],
   "dvT": "Equipos, solo si los necesita",
-  "dvSub": "No necesita equipos si su telemática o GPS comparte datos. Si no: una instalación por equipo y luego un arriendo mensual.",
+  "dvSub": "No necesita equipos si su telemática o GPS comparte datos. Si no: una instalación por equipo y luego un alquiler mensual.",
   "dvH1": "Equipo",
   "dvH2": "Instalación (una vez)",
-  "dvH3": "Arriendo / mes",
+  "dvH3": "Alquiler / mes",
   "devs": [
    {
     "n": "Rastreador de camión",
@@ -1472,7 +1475,7 @@ var body = fields.map(function (f) { return f[0] + ": " + f[1]; }).join("\n");
 try { window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body); } catch (e) {}
 self.setState({ sent: "mail", busy: false, err: false });
 };
-var data = { _subject: subject, _template: "table", _captcha: "false", lang: lang, page: location.href };
+var data = { _subject: subject, _template: "table", _captcha: "false", _blacklist: "casino, crypto, backlinks, seo services, loan offer, viagra", lang: lang, page: location.href };
 fields.forEach(function (f) { data[f[0]] = f[1]; });
 self.setState({ busy: true, err: false });
 try {
